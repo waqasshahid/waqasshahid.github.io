@@ -1,1 +1,425 @@
-Hello World
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Waqas Shahid | Engineering Manager &amp; Principal Software Engineer</title>
+<meta name="description" content="Waqas Shahid - Engineering Manager with 12+ years of experience leading distributed software teams across SaaS, eCommerce, Cybersecurity and EdTech.">
+<meta name="author" content="Waqas Shahid">
+<meta property="og:title" content="Waqas Shahid | Engineering Manager">
+<meta property="og:description" content="12+ years leading distributed engineering teams across SaaS, eCommerce, Cybersecurity and EdTech.">
+<meta property="og:type" content="profile">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Waqas Shahid",
+  "jobTitle": "Engineering Manager",
+  "email": "mailto:waqas-shahid@live.com",
+  "telephone": "+92-3452454249",
+  "url": "https://waqasshahid.github.io/",
+  "sameAs": ["https://www.linkedin.com/in/waqass"],
+  "address": {"@type": "PostalAddress", "addressLocality": "Karachi", "addressCountry": "PK"},
+  "alumniOf": "SZABIST, Karachi"
+}
+</script>
+<style>
+  :root {
+    --navy: #1f3864;
+    --navy-dark: #14264a;
+    --accent: #2f5597;
+    --tint: #dae3f3;
+    --text: #1d2433;
+    --muted: #5b6577;
+    --bg: #eef1f6;
+    --paper: #ffffff;
+    --line: #d5dbe7;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --navy: #9db8ec;
+      --navy-dark: #c4d4f5;
+      --accent: #8aa9e6;
+      --tint: #1f2a44;
+      --text: #e6eaf3;
+      --muted: #9aa4b8;
+      --bg: #0f1420;
+      --paper: #171e2e;
+      --line: #2b3550;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.6;
+    font-size: 16px;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+
+  .toolbar {
+    max-width: 920px;
+    margin: 20px auto 0;
+    padding: 0 16px;
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+  }
+  .btn {
+    font: inherit;
+    font-size: 14px;
+    border: 1px solid var(--accent);
+    background: var(--accent);
+    color: #fff;
+    padding: 8px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+  }
+  .btn.secondary { background: transparent; color: var(--accent); }
+  .btn:hover { opacity: .9; text-decoration: none; }
+
+  .page {
+    max-width: 920px;
+    margin: 16px auto 48px;
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    box-shadow: 0 6px 28px rgba(20, 38, 74, .10);
+    overflow: hidden;
+  }
+
+  header.hero {
+    text-align: center;
+    padding: 40px 32px 24px;
+    border-bottom: 4px solid var(--navy);
+  }
+  header.hero h1 {
+    margin: 0;
+    font-size: 2.4rem;
+    font-weight: 500;
+    letter-spacing: .04em;
+    color: var(--navy);
+    text-transform: uppercase;
+  }
+  .contact {
+    margin-top: 14px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 6px 22px;
+    font-size: .95rem;
+    color: var(--muted);
+  }
+  .contact strong { color: var(--text); font-weight: 600; }
+
+  .headline {
+    background: var(--tint);
+    text-align: center;
+    padding: 12px 20px;
+    font-weight: 700;
+    letter-spacing: .02em;
+  }
+
+  section { padding: 26px 40px 8px; }
+  h2 {
+    margin: 0 0 16px;
+    padding: 8px 14px;
+    background: var(--tint);
+    color: var(--text);
+    text-align: center;
+    font-size: 1rem;
+    font-weight: 700;
+    letter-spacing: .06em;
+    text-transform: uppercase;
+    border-radius: 3px;
+  }
+  .summary { text-align: justify; margin: 0 0 8px; }
+
+  .competencies {
+    list-style: none;
+    margin: 0 0 8px;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    border: 1.5px solid var(--text);
+  }
+  .competencies li {
+    padding: 8px 16px 8px 34px;
+    position: relative;
+    border-bottom: 1px solid var(--line);
+  }
+  .competencies li::before {
+    content: "\25AA";
+    position: absolute;
+    left: 14px;
+    color: var(--text);
+  }
+  .competencies li:nth-child(odd) { border-right: 1.5px solid var(--text); }
+  .competencies li:nth-last-child(-n+2) { border-bottom: 0; }
+
+  .skills { margin: 0 0 8px; }
+  .skills p { margin: 4px 0; }
+  .skills b { color: var(--text); }
+
+  .job { margin-bottom: 26px; }
+  .job .company { margin: 0; font-size: 1.05rem; font-weight: 700; }
+  .job .company span { font-weight: 400; }
+  .job .company .mode { font-weight: 700; }
+  .job .blurb { margin: 2px 0 8px; font-style: italic; color: var(--muted); font-size: .92rem; }
+  .role-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+    font-weight: 700;
+    padding-bottom: 4px;
+    border-bottom: 2px solid var(--navy);
+    margin-bottom: 8px;
+  }
+  .role-row .dates { white-space: nowrap; }
+  .job ul { margin: 0; padding-left: 22px; }
+  .job li { margin-bottom: 6px; }
+
+  .projects, .certs { margin: 0 0 8px; padding-left: 20px; }
+  .projects li, .certs li { margin-bottom: 6px; }
+  .projects b { color: var(--text); }
+
+  .edu p { margin: 2px 0; }
+  .center { text-align: center; margin: 0 0 8px; }
+
+  footer {
+    text-align: center;
+    padding: 18px;
+    color: var(--muted);
+    font-size: .85rem;
+    border-top: 1px solid var(--line);
+    margin-top: 20px;
+  }
+
+  @media (max-width: 640px) {
+    header.hero { padding: 28px 18px 18px; }
+    header.hero h1 { font-size: 1.7rem; }
+    section { padding: 22px 18px 6px; }
+    .competencies { grid-template-columns: 1fr; }
+    .competencies li:nth-child(odd) { border-right: 0; }
+    .competencies li:nth-last-child(2) { border-bottom: 1px solid var(--line); }
+    .summary { text-align: left; }
+  }
+
+  @media print {
+    @page { size: A4; margin: 12mm; }
+    :root {
+      --navy: #1f3864; --accent: #2f5597; --tint: #dae3f3;
+      --text: #1d2433; --muted: #5b6577; --bg: #fff; --paper: #fff; --line: #d5dbe7;
+    }
+    body { background: #fff; font-size: 11pt; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .toolbar { display: none; }
+    .page { margin: 0; border: 0; box-shadow: none; border-radius: 0; max-width: none; }
+    section { padding: 14px 6px 4px; }
+    .job { break-inside: avoid; }
+    h2 { break-after: avoid; }
+    a { color: var(--accent); }
+  }
+</style>
+</head>
+<body>
+
+<div class="toolbar">
+  <button class="btn" onclick="window.print()">Download / Print PDF</button>
+  <a class="btn secondary" href="https://www.linkedin.com/in/waqass" target="_blank" rel="noopener">LinkedIn</a>
+</div>
+
+<main class="page">
+
+  <header class="hero">
+    <h1>Waqas Shahid</h1>
+    <div class="contact">
+      <span><strong>Mobile:</strong> <a href="tel:+923452454249">+92-3452454249</a></span>
+      <span><strong>Email:</strong> <a href="mailto:waqas-shahid@live.com">waqas-shahid@live.com</a></span>
+      <span><strong>Location:</strong> Karachi, Pakistan</span>
+      <span><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/waqass" target="_blank" rel="noopener">www.linkedin.com/in/waqass</a></span>
+    </div>
+  </header>
+
+  <div class="headline">Engineering Manager | Team Lead | Principal Software Engineer</div>
+
+  <section id="summary">
+    <p class="summary">Engineering Manager with 12+ years of experience leading distributed software teams across SaaS, eCommerce, Cybersecurity, and EdTech organizations. Experienced in scaling engineering teams, delivering AI-powered products, modernizing legacy platforms, and driving Agile transformation. Proven success leading cross-functional teams across multiple countries while partnering with executives to deliver business outcomes.</p>
+  </section>
+
+  <section id="competencies">
+    <h2>Core Competencies</h2>
+    <ul class="competencies">
+      <li>Engineering Leadership</li>
+      <li>Distributed Systems</li>
+      <li>Technical Strategy</li>
+      <li>Cloud Architecture</li>
+      <li>People Management</li>
+      <li>Cross-functional Leadership</li>
+      <li>Agile Delivery</li>
+      <li>Hiring &amp; Team Building</li>
+      <li>AI Product Development</li>
+      <li>Stakeholder Management</li>
+      <li>Software Architecture</li>
+      <li>System Design</li>
+    </ul>
+  </section>
+
+  <section id="skills">
+    <h2>Skills and Expertise</h2>
+    <div class="skills">
+      <p><b>Leadership:</b> Engineering Management, People Management, Technical Strategy, Hiring, Mentoring, Performance Reviews, KPIs, OKRs, Agile, Scrum</p>
+      <p><b>Architecture:</b> System Design, Microservices, REST APIs, Event-Driven Architecture, Distributed Systems</p>
+      <p><b>Cloud:</b> AWS, EC2, Load Balancer, S3, Docker</p>
+      <p><b>Backend:</b> PHP, Laravel, Yii, Java, Spring Boot, Python</p>
+      <p><b>Databases:</b> MySQL, MongoDB, SQL Server, Oracle</p>
+      <p><b>Tools:</b> JIRA, Confluence, Git, GitHub, Bitbucket, Notion</p>
+    </div>
+  </section>
+
+  <section id="experience">
+    <h2>Professional Experience</h2>
+
+    <article class="job">
+      <h3 class="company">KnowledgeCity, Inc., <span>Carlsbad, CA, USA</span> <span class="mode">- Remote</span></h3>
+      <p class="blurb">KnowledgeCity is a leading online learning and training platform delivering thousands of courses to enterprise clients worldwide.</p>
+      <div class="role-row"><span>Engineering Manager</span><span class="dates">Jan 2026 - May 2026</span></div>
+      <ul>
+        <li>Interviewed, evaluated, and successfully onboarded 10+ engineering resources including Backend Engineers, Frontend Engineers, a Data QA Engineer, a PowerBI Developer, and a BI Analyst, building a high-performing cross-functional team.</li>
+        <li>Led end-to-end research and design of a greenfield Data Warehouse for KnowledgeCity, conducting comprehensive cost analysis and selecting the optimal tooling stack aligned with business requirements and budget constraints.</li>
+        <li>Managed distributed developer and QA teams across Ukraine, Egypt, and Pakistan, ensuring seamless collaboration and delivery across time zones through structured async communication and Agile ceremonies.</li>
+        <li>Directed delivery of multiple product enhancements while leading engineering execution across the Reports domain, maintaining 100% SLA adherence for bug resolution.</li>
+        <li>Successfully implemented Agile/Scrum methodology across the engineering team, introducing sprint planning, retrospectives, and velocity tracking to improve delivery predictability.</li>
+        <li>Architected and led delivery of an AI-assisted enterprise User Directory platform from scratch, enabling Single Sign-On (SSO) across multiple platforms, with full ACL implementation, admin dashboard, user role/group syncing, user profiling, audit logs, real-time alerts, and usage analytics.</li>
+      </ul>
+    </article>
+
+    <article class="job">
+      <h3 class="company">Polymer Solutions Inc., <span>New York, USA</span> <span class="mode">- Remote</span></h3>
+      <p class="blurb">Polymer DSPM secures sensitive enterprise data by combining data observability, DLP, and human risk management, integrating with major SaaS applications.</p>
+      <div class="role-row"><span>Engineering Manager</span><span class="dates">Dec 2024 - Sep 2025</span></div>
+      <ul>
+        <li>Led the development of a Laravel-based core data collection system that ingests data from diverse SaaS platforms and integrates with an in-house Python-based scanning engine for automated policy enforcement.</li>
+        <li>Designed and optimized end-to-end workflows for data processing, validation, and policy violation detection, enhancing overall security posture and regulatory compliance.</li>
+        <li>Managed a cross-functional engineering team of 8 resources &mdash; assigning tasks, conducting code reviews, and providing technical mentorship to deliver high-quality, production-ready code consistently.</li>
+        <li>Collaborated with product and security stakeholders to define and refine system requirements, reducing data security incident response time.</li>
+        <li>Integrated the platform with multiple enterprise SaaS applications to streamline data ingestion pipelines and enforce data loss prevention policies at scale.</li>
+      </ul>
+    </article>
+
+    <article class="job">
+      <h3 class="company">RepairDesk Inc., <span>Wilmington, Delaware, USA</span> <span class="mode">- Remote</span></h3>
+      <p class="blurb">RepairDesk is a leading cloud-based POS and repair shop management platform trusted by 2,700+ businesses globally across 30+ languages.</p>
+      <div class="role-row"><span>Engineering Manager</span><span class="dates">Mar 2024 - Nov 2024</span></div>
+      <ul>
+        <li>Directed engineering delivery across two parallel development squads comprising approximately 20 Software Engineers and 6 QA Engineers, collaborating with two Engineering Leads and directly managing the QA Lead to ensure synchronized execution across modernization and platform revamp initiatives.</li>
+        <li>Led the modernization of a large-scale legacy PHP/Yii platform by introducing modern frontend technologies, reducing technical debt and improving application performance and maintainability.</li>
+        <li>Drove product security initiatives including vulnerability assessments and secure coding standards to safeguard customer POS data.</li>
+        <li>Defined and executed quarterly OKRs aligned with company strategic goals, improving team delivery velocity and reducing critical bug backlog by 40%.</li>
+        <li>Led performance optimization initiatives across high-traffic reporting modules, driving database tuning efforts that significantly improved application responsiveness and user experience.</li>
+        <li>Managed full product regression testing cycles and mentored team members on best engineering practices, fostering a culture of continuous improvement.</li>
+      </ul>
+    </article>
+
+    <article class="job">
+      <h3 class="company">Jade E-Services Pakistan (Pvt) Limited (Daraz.pk - Alibaba Group), <span>Karachi, Pakistan</span> <span class="mode">- Hybrid</span></h3>
+      <p class="blurb">South Asia&rsquo;s leading e-commerce platform operating across five countries.</p>
+      <div class="role-row"><span>Team Lead</span><span class="dates">Jan 2018 - Mar 2024</span></div>
+      <ul>
+        <li>Served as the primary technical lead for the 10-month carve-out of Daraz&rsquo;s legacy Order Management System (OMS) from Jumia while working onsite in Porto, Portugal, successfully migrating the platform to Daraz&rsquo;s AWS infrastructure with zero data loss.</li>
+        <li>Led 12 Software Engineers across three product squads and partnered with QA leadership to deliver reliable production releases on a two-week Agile cadence, while coordinating rapid hotfix deployments for business-critical production issues.</li>
+        <li>Architected and deployed Daraz Pakistan&rsquo;s production infrastructure on AWS (EC2, Auto Scaling, Elastic Load Balancing, and Amazon S3), providing a scalable foundation for mission-critical commerce systems.</li>
+        <li>Collaborated with engineering teams at Lazada (Singapore) to gain Data Warehouse expertise, then helped design and build Daraz&rsquo;s enterprise Data Warehouse from the ground up, enabling enterprise reporting and business intelligence.</li>
+        <li>Led engineering initiatives across Warehouse Management, Order Management, Logistics, Seller Center, Payments, Digital Products, and Operations as part of a multi-squad engineering organization supporting 50+ warehouses across Pakistan, Bangladesh, Sri Lanka, Nepal, and Myanmar.</li>
+        <li>Delivered strategic initiatives including the 3PL-to-Apollo migration within two months and supported post-acquisition technology integration following Alibaba&rsquo;s acquisition of Daraz, contributing to platforms serving millions of customers across South Asia.</li>
+      </ul>
+    </article>
+
+    <article class="job">
+      <h3 class="company">Advanced Research Projects and Technologies Pvt. Ltd (Arpatech), <span>Karachi, Pakistan</span> <span class="mode">- Onsite</span></h3>
+      <p class="blurb">$2 Million (USD) annual revenue, 150-strong software services company with satellite offices around the globe servicing international supply chain, order management, traceability, security, and startup clients.</p>
+      <div class="role-row"><span>Lead PHP Developer</span><span class="dates">Nov 2015 - Dec 2017</span></div>
+      <ul>
+        <li>Developed and maintained multiple web applications and mobile APIs for e-commerce and supply chain clients generating $2M+ annual revenue.</li>
+        <li>Built a custom web crawler to expand inventory directories, improving catalog coverage significantly.</li>
+        <li>Outsourced to Daraz for 1.5 years, independently managed a 100+ module operations system and completed the Kaymu-to-Daraz platform migration.</li>
+        <li>Followed Agile engineering practices, adhered to strict coding standards, and managed AWS deployments end-to-end.</li>
+      </ul>
+    </article>
+
+    <article class="job">
+      <h3 class="company">Noma Technologies LLC, <span>Karachi, Pakistan</span> <span class="mode">- Onsite</span></h3>
+      <div class="role-row"><span>Projects Team Lead &amp; Sr. Software Developer</span><span class="dates">Aug 2014 - Oct 2015</span></div>
+      <ul>
+        <li>Managed multiple simultaneous client projects, reporting to US-based leadership; handled GIT versioning and all production deployments.</li>
+        <li>Engaged directly with clients for requirements gathering on e-commerce solutions, delivering projects across both solo and team-based models.</li>
+      </ul>
+    </article>
+
+    <article class="job">
+      <h3 class="company">MTech Pvt. Ltd., <span>Karachi, Pakistan</span> <span class="mode">- Onsite</span></h3>
+      <div class="role-row"><span>Software Engineer</span><span class="dates">Jun 2013 - Jun 2014</span></div>
+      <ul>
+        <li>Built the company&rsquo;s internal Project Management System with integrated HRMS features using Yii Framework and MySQL.</li>
+        <li>Contributed to product development including a real-time cricket scoreboard and a fantasy cricket application.</li>
+      </ul>
+    </article>
+
+    <article class="job">
+      <h3 class="company">Hertz Media, <span>Karachi, Pakistan</span> <span class="mode">- Onsite</span></h3>
+      <div class="role-row"><span>Associate Web Developer</span><span class="dates">Dec 2011 - Jun 2012</span></div>
+      <ul>
+        <li>Designed and developed responsive websites using HTML, CSS, and PHP; integrated mockups into WordPress with seamless client-tailored functionality.</li>
+      </ul>
+    </article>
+  </section>
+
+  <section id="projects">
+    <h2>Notable Projects</h2>
+    <ul class="projects">
+      <li><b>User Directory (SSO/ACL):</b> AI-assisted SSO platform with ACL, RBAC, audit logs and real-time monitoring.</li>
+      <li><b>Daraz Multi-System Platform:</b> Distributed logistics platform supporting millions of users.</li>
+      <li><b>Polymer DSPM Core Engine:</b> Enterprise SaaS Data Security Platform.</li>
+      <li><b>RepairDesk POS Platform:</b> Cloud POS platform serving 2,700+ businesses, built with Yii/Laravel.</li>
+      <li><b>SecureCast (CodeIgniter/MongoDB):</b> Enterprise content security platform.</li>
+      <li><b>Arpatech Ventures Dashboard:</b> Startup portfolio management platform.</li>
+      <li><b>TazaMart (WordPress/WooCommerce):</b> WooCommerce grocery marketplace.</li>
+      <li><b>Crickistan Fantasy League App:</b> Fantasy cricket application with real-time scoring.</li>
+    </ul>
+  </section>
+
+  <section id="education" class="edu">
+    <h2>Education</h2>
+    <p><b>Formal:</b> Bachelor of Science in Computer Science</p>
+    <p>Shaheed Zulfikar Ali Bhutto Institute of Science &amp; Technology (SZABIST), Karachi, Pakistan</p>
+    <p>August 2010 - May 2014</p>
+  </section>
+
+  <section id="certifications">
+    <h2>Certifications &amp; Achievements</h2>
+    <ul class="certs">
+      <li>Microsoft Certified Professional &ndash; Programming in HTML5 with JavaScript and CSS3 (70-480)</li>
+      <li>Microsoft Certified &ndash; Server Virtualization with Windows Server Hyper-V &amp; System Center (74-409)</li>
+      <li>IBM DB2 Academic Associate: DB2 Database and Application Fundamentals</li>
+      <li>Oracle Application Development Certification</li>
+      <li>Runner-Up &ndash; Karachi Innovation Challenge (Pakistan Innovation Foundation)</li>
+      <li>48-Hour Hackathon Participant | SZABIST Mobile Development Conference</li>
+      <li>IT Head &ndash; SZABIST Student Council | Member, ACM Event Management</li>
+    </ul>
+  </section>
+
+  <section id="eligibility">
+    <h2>Work Authorization / Work Eligibility</h2>
+    <p class="center">Open to Remote | Relocation | Immediate Availability</p>
+  </section>
+
+  <footer>&copy; <span id="yr"></span> Waqas Shahid</footer>
+</main>
+
+<script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
+</body>
+</html>
